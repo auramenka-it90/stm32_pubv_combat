@@ -1,0 +1,48 @@
+!SESSION 2026-02-02 07:59:27.261 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=ru_RU
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY org.eclipse.core.net 1 0 2026-02-02 07:59:56.426
+!MESSAGE System property http.proxyHost is not set but should be 10.0.108.70.
+
+!ENTRY org.eclipse.core.net 1 0 2026-02-02 07:59:56.426
+!MESSAGE System property http.proxyPort is not set but should be 8080.
+
+!ENTRY org.eclipse.core.net 1 0 2026-02-02 07:59:56.428
+!MESSAGE System property https.proxyHost is not set but should be 10.0.108.70.
+
+!ENTRY org.eclipse.core.net 1 0 2026-02-02 07:59:56.428
+!MESSAGE System property https.proxyPort is not set but should be 8080.
+
+!ENTRY org.eclipse.core.net 1 0 2026-02-02 07:59:56.432
+!MESSAGE System property https.proxyHost is not set but should be 10.0.108.70.
+
+!ENTRY org.eclipse.core.net 1 0 2026-02-02 07:59:56.432
+!MESSAGE System property https.proxyPort is not set but should be 8080.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-02-02 07:59:58.649
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-02 07:59:58.650
+!MESSAGE Log4j2 initialized with config file D:\Work_20xx\IT90\Work\STM32\pin_stm32F411ret6tr\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-02 08:00:02.603
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2026-02-11 17:10:08.654 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=ru_RU
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data D:\Work_20xx\IT90\Work\STM32\pin_stm32F411ret6tr
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-02-11 17:10:12.230
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-11 17:10:12.231
+!MESSAGE Log4j2 initialized with config file D:\Work_20xx\IT90\Work\STM32\pin_stm32F411ret6tr\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-11 17:10:14.665
+!MESSAGE Started RMI Server, listening on port 41337
